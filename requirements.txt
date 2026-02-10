@@ -1,0 +1,28 @@
+# Core dependencies for Budget-Aware Active Reading Evaluation
+# Python 3.8+ required
+
+# JSON processing (faster than built-in json)
+ujson>=5.0.0,<6.0.0
+
+# Numerical computing for bootstrap and statistics
+numpy>=1.21.0,<2.0.0
+
+# Tokenizers for accurate token counting
+# OpenAI models (GPT-3.5, GPT-4, etc.)
+tiktoken>=0.5.0,<1.0.0
+
+# HuggingFace models (LLaMA, Mistral, etc.)
+transformers>=4.30.0,<5.0.0
+
+# Optional: For faster tokenization with HuggingFace
+# Uncomment if needed
+# tokenizers>=0.13.0,<1.0.0
+
+# Optional: For model downloads from HuggingFace Hub
+# Uncomment if needed
+# huggingface-hub>=0.16.0,<1.0.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0  # For testing
+# black>=23.0.0  # For code formatting
+# mypy>=1.0.0    # For type checking
