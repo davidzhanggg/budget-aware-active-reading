@@ -1,0 +1,251 @@
+qid,question,is_correct,precision,recall,error_category
+5a8b57f25542995d1e6f1371,Were Scott Derrickson and Ed Wood of the same nationality?,False,1.0,1.0,Reasoning Fail
+5a8c7595554299585d9e36b6,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,True,1.0,1.0,Perfect
+5a85ea095542994775f606a8,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",True,1.0,1.0,Perfect
+5adbf0a255429947ff17385a,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,True,1.0,1.0,Perfect
+5a8e3ea95542995a26add48d,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?",True,1.0,1.0,Perfect
+5abd94525542992ac4f382d2,2014 S/S is the debut album of a South Korean boy group that was formed by who?,True,1.0,1.0,Perfect
+5a85b2d95542997b5ce40028,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,False,0.5,0.5,Premature Stop
+5a87ab905542996e4f3088c1,The arena where the Lewiston Maineiacs played their home games can seat how many people?,True,1.0,1.0,Perfect
+5a7bbb64554299042af8f7cc,"Who is older, Annie Morton or Terry Richardson?",False,1.0,1.0,Reasoning Fail
+5a8db19d5542994ba4e3dd00,Are Local H and For Against both from the United States?,True,1.0,1.0,Perfect
+5a7166395542994082a3e814,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",True,1.0,1.0,Perfect
+5a877e5d5542993e715abf7d,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",True,1.0,1.0,Perfect
+5ab3b0bf5542992ade7c6e39,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,False,0.0,0.0,Premature Stop
+5ab56e32554299637185c594,Are Random House Tower and 888 7th Avenue both used for real estate?,False,1.0,1.0,Reasoning Fail
+5ab6d09255429954757d337d,The football manager who recruited David Beckham managed Manchester United during what timeframe?,True,1.0,1.0,Perfect
+5a75e05c55429976ec32bc5f,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,True,1.0,1.0,Perfect
+5ab3e45655429976abd1bcd4,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,False,1.0,1.0,Reasoning Fail
+5ab29c24554299449642c932,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,True,1.0,1.0,Perfect
+5ae0d4c9554299603e418468,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,True,1.0,1.0,Perfect
+5a8133725542995ce29dcbdb,"Which writer was from England, Henry Roth or Robert Erskine Childers?",True,1.0,1.0,Perfect
+5ae7a8175542993210983ed8,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,True,1.0,1.0,Perfect
+5ae6050f55429929b0807a5e,This singer of A Rather Blustery Day also voiced what hedgehog?,False,1.0,1.0,Reasoning Fail
+5adddccd5542997dc7907069,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",False,1.0,1.0,Reasoning Fail
+5ae2070a5542994d89d5b313,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",False,1.0,1.0,Reasoning Fail
+5ae22b8d554299234fd0440f,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,False,1.0,1.0,Reasoning Fail
+5a722b8655429971e9dc9329,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,True,1.0,1.0,Perfect
+5adf37a95542995ec70e8f97,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",True,1.0,1.0,Perfect
+5abd259d55429924427fcf1a,"Are both Dictyosperma, and Huernia described as a genus?",True,1.0,1.0,Perfect
+5a828c8355429966c78a6a50,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,True,1.0,1.0,Perfect
+5a8a3e745542996c9b8d5e70,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",True,1.0,1.0,Perfect
+5ac23ff0554299636651994d,"When was Poison's album ""Shut Up, Make Love"" released?",True,1.0,1.0,Perfect
+5ae4a3265542995ad6573de5,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",True,1.0,1.0,Perfect
+5ae0361155429925eb1afc2c,Which  French ace pilot and adventurer fly L'Oiseau Blanc,False,1.0,1.0,Reasoning Fail
+5abc0a5d5542993f40c73c64,Are Freakonomics and In the Realm of the Hackers both American documentaries?,True,1.0,1.0,Perfect
+5a7cc50e554299452d57ba3e,"Which band, Letters to Cleo or Screaming Trees, had more members?",False,1.0,1.0,Reasoning Fail
+5abf63f15542997ec76fd3ea,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,False,0.5,0.5,Premature Stop
+5a8ef2a75542995a26add583,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,True,1.0,1.0,Perfect
+5a80721b554299485f5985ef,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",True,1.0,1.0,Perfect
+5ab51dae5542991779162d82,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,True,1.0,1.0,Perfect
+5a7571135542992d0ec05f98,Ralph Hefferline was a psychology professor at a university that is located in what city?,True,1.0,1.0,Perfect
+5a7a0e1e5542990783324e1a,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,True,1.0,1.0,Perfect
+5a74106b55429979e288289e,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,True,1.0,1.0,Perfect
+5a79311755429970f5fffe67,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",True,1.0,1.0,Perfect
+5ab2d3df554299194fa9352c,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,True,1.0,1.0,Perfect
+5a760ab65542994ccc918697,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,False,0.5,0.5,Premature Stop
+5a7d54165542995f4f402256,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",False,1.0,1.0,Reasoning Fail
+5ab859a955429934fafe6d7b,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,True,1.0,1.0,Perfect
+5add61d65542995b365fab21,What type of forum did a former Soviet statesman initiate?,True,1.0,1.0,Perfect
+5a8e068b5542995085b37384,Are Ferocactus and Silene both types of plant?,True,1.0,1.0,Perfect
+5abbf698554299114383a0b5,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,True,0.5,0.5,Premature Stop
+5a8e1027554299653c1aa15f,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,False,1.0,1.0,Reasoning Fail
+5ab84bf555429916710eb01f,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,True,1.0,1.0,Perfect
+5a77724455429972597f153e,What race track in the midwest hosts a 500 mile race eavery May?,True,1.0,1.0,Perfect
+5a87c13f5542996e4f30890c,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",True,1.0,1.0,Perfect
+5ab96ab755429970cfb8eacd,"Ellie Goulding worked with what other writers on her third studio album, Delirium?",True,1.0,1.0,Perfect
+5a8a43eb5542996c9b8d5e82,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,True,1.0,1.0,Perfect
+5ae73acb5542991e8301cc07,D1NZ is a series based on what oversteering technique?,True,1.0,1.0,Perfect
+5a7320565542991f9a20c61d,who is younger Keith Bostic or Jerry Glanville ?,False,1.0,1.0,Reasoning Fail
+5ae32e125542991a06ce9946,"According to the 2001 census, what was the population of the city in which Kirton End is located?",True,1.0,1.0,Perfect
+5adc53f75542996e6852530a,Are both Cypress and Ajuga genera?,True,1.0,1.0,Perfect
+5a8b20335542996c9b8d5fb3,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,False,1.0,1.0,Reasoning Fail
+5a85fb085542994775f606de,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,True,1.0,1.0,Perfect
+5a7be2595542997c3ec972ac,"Who was born earlier, Emma Bull or Virginia Woolf?",True,1.0,1.0,Perfect
+5a77152355429966f1a36c2e,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,True,1.0,1.0,Perfect
+5a8f4c8d554299458435d5a3,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,True,1.0,1.0,Perfect
+5a80840f554299485f59863b,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,True,1.0,1.0,Perfect
+5a8361b65542992ef85e22a0,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,True,1.0,1.0,Perfect
+5ae7ba7a5542993210983f12,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",False,0.0,0.0,Premature Stop
+5ac2acff55429921a00ab02b,who is the younger brother of The episode guest stars of The Hard Easy ,True,0.5,0.5,Premature Stop
+5aba7cfe554299232ef4a2fd,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,True,1.0,1.0,Perfect
+5ae5aba0554299546bf82f17,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",False,1.0,1.0,Reasoning Fail
+5ae1f4cb554299234fd0436d,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,False,1.0,1.0,Reasoning Fail
+5ae7e1fc55429952e35ea9cc,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,True,1.0,1.0,Perfect
+5ae37c765542992f92d822d4,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",True,0.5,0.5,Premature Stop
+5ae33c4d5542992f92d82262,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,False,1.0,1.0,Reasoning Fail
+5a77cb335542997042120b3a,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,True,1.0,1.0,Perfect
+5a8979f4554299669944a52e,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,True,1.0,1.0,Perfect
+5a713ea95542994082a3e6e4,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,False,1.0,1.0,Reasoning Fail
+5a78bd9b554299078472774a,What nationality were social anthropologists Alfred Gell and Edmund Leach?,True,1.0,1.0,Perfect
+5a7625e8554299109176e66a,In which year was the King who made the 1925 Birthday Honours born?,True,1.0,1.0,Perfect
+5ae2dd2055429928c423950d,"What is the county seat of the county where East Lempster, New Hampshire is located?",True,1.0,1.0,Perfect
+5abdf12255429976d4830a2f,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,True,1.0,1.0,Perfect
+5a88658955429938390d3f47,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,False,1.0,1.0,Reasoning Fail
+5a86ebac55429960ec39b6d6,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?",True,1.0,1.0,Perfect
+5aba5d2e55429901930fa799,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",True,1.0,1.0,Perfect
+5ae5736e5542990ba0bbb2b3,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?",True,1.0,1.0,Perfect
+5ae005b555429942ec259bec,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",True,1.0,1.0,Perfect
+5a7759fc5542993569682d60,Where are Teide National Park and Garajonay National Park located?,True,1.0,1.0,Perfect
+5a835478554299123d8c20ed,How many copies of Roald Dahl's variation on a popular anecdote sold?,True,1.0,1.0,Perfect
+5aba749055429901930fa7d8,What occupation do Chris Menges and Aram Avakian share?,True,1.0,1.0,Perfect
+5abfb3425542990832d3a1c0,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,True,1.0,1.0,Perfect
+5ac3165c5542995ef918c10a,Which American film director hosted the 18th Independent Spirit Awards in 2002?,True,1.0,1.0,Perfect
+5ae53b545542990ba0bbb23c,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,True,1.0,1.0,Perfect
+5ae224da554299234fd043ee,Do the drinks Gibson and Zurracapote both contain gin?,False,1.0,1.0,Reasoning Fail
+5ae2b770554299495565db0f,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",False,0.5,0.5,Premature Stop
+5a80b3a9554299485f5986cc,Tysons Galleria is located in what county?,True,1.0,1.0,Perfect
+5a8e0a005542995085b373a1,Bordan Tkachuk was the CEO of a company that provides what sort of products?,True,1.0,1.0,Perfect
+5ac1b8ee5542994d76dccedc,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",True,1.0,1.0,Perfect
+5adccd795542990d50227d2c,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,False,1.0,1.0,Reasoning Fail
+5a84c4135542994c784dda31,Are Yingkou and Fuding the same level of city?,True,1.0,1.0,Perfect
+5a85eed75542996432c5713b,Where did the descendants of the group of black Indians associated with the Seminole people settle?,False,0.5,0.5,Premature Stop
+5a774e9c55429972597f14f3,David Huntsinger has worked with this gospel singer born in the month of July?,True,1.0,1.0,Perfect
+5ae738f75542991bbc9761c4,What year was the brother of this first round draft pick by the Washington Redskins drafted?,False,1.0,1.0,Reasoning Fail
+5ac32b565542995ef918c154,Where is the stadium at which 1964 Georgia Tech Yellow Jackets football team played their home game located? ,False,1.0,1.0,Reasoning Fail
+5abc8d75554299700f9d7900,"Since 2 June 2017, The Leader of Fine Gael had been held by which Irish Fine Gael politician who has served as Taoiseach and Minister for Defence?",True,1.0,1.0,Perfect
+5a8bb29b554299240d9c2089,Which American film actor and dancer starred in the 1945 film Johnny Angel?,True,1.0,1.0,Perfect
+5ab659e355429954757d324e,hree Men on a Horse is a play by a playwright born in which year ?,True,1.0,1.0,Perfect
+5a8b8b3155429949d91db5d7,What type of activity does Owner earnings and Warren Buffett have in common?,False,1.0,1.0,Reasoning Fail
+5ae7eaf65542994a481bbe1d,When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ,True,1.0,1.0,Perfect
+5a8c4c625542995e66a475a1,"Which airplane was this Major test-flying after whom the base, that 514th Flight Test Squadron is stated at, is named?",True,1.0,1.0,Perfect
+5a818387554299260e20a291,"Based on a True Story... is an album by which country music star, with the single My Eyes?",False,0.5,0.5,Premature Stop
+5ab978855542996be2020512,"Over how many centuries were the ""dwelling place of the dead"" built?",True,0.5,0.5,Premature Stop
+5ae63dad55429929b0807afe,"When was the British author who wrote the novel on which ""Here We Go Round the Mulberry Bush"" was based born? ",True,1.0,1.0,Perfect
+5a7a455c5542994f819ef1a7,"Who died first, George Archainbaud or Ralph Murphy?",False,1.0,1.0,Reasoning Fail
+5a7dcc775542990b8f503ab5,Which component of shellite has the formula (ON)CHOH?,True,1.0,1.0,Perfect
+5a887bc0554299206df2b2b6,The Argentine PGA Championship record holder has won how many tournaments worldwide?,False,1.0,1.0,Reasoning Fail
+5a83880e554299123d8c214e,Suicide's 1977 released album features a song based on what brand's comic character?,True,1.0,1.0,Perfect
+5a879adb5542996e4f30887f,What other political position did the person who introduced the DISCLOSE Act hold?,False,1.0,1.0,Reasoning Fail
+5add11935542994734353827,Were the bands Skin Yard and Ostava from the U.S.?,False,1.0,1.0,Reasoning Fail
+5a8c5569554299240d9c2126,Are Daryl Hall and Gerry Marsden both musicians?,True,1.0,1.0,Perfect
+5a75f0ea5542994ccc91866c,What major truck road is located in Backford Cross?,True,1.0,1.0,Perfect
+5a89f5815542993b751ca9c5,In which role did Caroline Carver played in a 1999 Hallmark Entertainment made-for-TV fantasy movie?,True,1.0,1.0,Perfect
+5a8d5fc6554299585d9e37c6,"What's the name of the fantasy film starring Sarah Bolger, featuring a New England family who discover magical creatures around their estate?",True,1.0,1.0,Perfect
+5ac120c55542992a796dedfc,Maxeda has been owned since 2004 by which American multinational equity firm?,True,1.0,1.0,Perfect
+5ab7c1a955429928e1fe38c8,The youngest daughter of Lady Mary-Gaye Curzon stars with Douglas Smith and Lucien Laviscount  in what 2017 film?,True,1.0,1.0,Perfect
+5abd01205542992ac4f3819b,Mummulgum is a stop on the Bruxner Highway before reaching the town on the banks of which river?,True,1.0,1.0,Perfect
+5ab69c25554299110f219a39,"Which American audio engineer and clandestine chemist, who was a key figure in the San Francisco Bay Area hippie movement during the 1960s recorded the album ""Old and in the Way?""",True,1.0,1.0,Perfect
+5a7b12a355429927d897bf2a,When was the palace founded at which Columba de Dunbar died in 1435?,True,1.0,1.0,Perfect
+5ae0006755429925eb1afbd3,"Where is the Bubblegum Alley, that is similar to Gum Wall, located in California?",True,0.5,0.5,Premature Stop
+5ae305df5542992decbdcdc3,"At what venue was the January 2, 2012 game featured the University of Louisville team?",True,1.0,1.0,Perfect
+5a8574945542997b5ce3fffb,"Which film was Oscar nominated, LaLee's Kin: The Legacy of Cotton or Gimme Shelter, the 1970 Rolling Stones documentary?",True,1.0,1.0,Perfect
+5a7332935542991f9a20c67d,"Which board game was published most recently, Pirate's Cove or Catan?",True,1.0,1.0,Perfect
+5a80071f5542992bc0c4a684,Alice David is the voice of Lara Croft in a video game developed by which company ?,True,1.0,1.0,Perfect
+5ae73c065542991e8301cc18,"Which Eminem album included vocals from a singer who had an album titled ""Unapologetic""?",True,1.0,1.0,Perfect
+5a87d8215542994775f60800,"This American crime film set in South Los Angeles was written and directed by the same director and writer of screenwriter of ""Street Kings"", ""End of Watch"", ""Sabotage"", ""Fury"" and what other film? ",False,1.0,1.0,Reasoning Fail
+5ac2ffbd554299677310267b,SuperMansion starred the actress who had a recurring role as whom on Workaholics?,True,1.0,1.0,Perfect
+5a7c960655429935c91b5244,"The 1974 Texas Tech Raiders football team represented what public research university in Lubbock, Texas?",True,1.0,1.0,Perfect
+5a7d61775542991319bc93b9,"During Siege of Bharatpur, which Commander-in-Chief of Ireland and Commander-in-Chief of India contributed to the storming of the castle?",False,0.5,0.5,Premature Stop
+5ac1c6805542994ab5c67e11,For what type of work is the production company for The Year Without a Santa Claus best known?,True,0.5,0.5,Premature Stop
+5a7a230e5542996a35c170ee,"What year was the film that starred the composer for ""The Naked Brothers Band""?",True,1.0,1.0,Perfect
+5ae4627d5542991a06ce9a4d,The author of Sexual Politics attended which British University?,True,1.0,1.0,Perfect
+5ac2d1d755429921a00ab053,"Who had the best singles ranking, Roberta Vinci or Jorge Lozano?",True,1.0,1.0,Perfect
+5ab4e3065542990594ba9cb4,Both Truth in Science and Discovery embrace what campaign?,True,1.0,1.0,Perfect
+5ac298f9554299657fa28fc9,"Josey Scott and Ian Watkins were both promising musicians. Which of these talented men was incarcerated, impacting his career with a rock band?",False,1.0,1.0,Reasoning Fail
+5ab6a2be554299710c8d1f08,The movies Queen of Blood and Battle Beyond the Sun both contained scenes from what 1959 Soviet feature?,True,1.0,1.0,Perfect
+5a738d27554299623ed4abf3,"Who was born first, Erika Jayne or Marco Da Silva",False,1.0,1.0,Reasoning Fail
+5ab2a186554299295394677b,"When did the English local newspaper, featuring the sculpture and war memorial in the Forbury gardens, change names?",True,1.0,1.0,Perfect
+5a8704f8554299211dda2ba4,What is the name of the Isles who were led by Aonghus Mór and covered a total land area of over 8300 km2?,True,1.0,1.0,Perfect
+5ab5ed505542997d4ad1f255,"Who is Bruce Spizer an expert on, known as the most influential act of the rock era?",True,1.0,1.0,Perfect
+5a77c1505542997042120b1b,"Which song was behind the third single on the album  ""A Lot About Livin' (And a Little 'bout Love)"" for two weeks on the country charts?",False,0.5,0.5,Premature Stop
+5a88d745554299206df2b378,What occupation was shared by David Yates and Pietro Germi?,True,1.0,1.0,Perfect
+5ae748d1554299572ea547b0,"Marcus Wayne Garland spent nine seasons with an American professional baseball team that is based in Baltimore, Maryland, and was one of the AMerican League's original eight charter franchises when the league was established in what year?",True,1.0,1.0,Perfect
+5a7a8a9c554299042af8f666,The lamp used in many lighthouses is similiar to this type of lamp patented in 1780 by Aimé Argand?,True,0.5,0.5,Premature Stop
+5adffe7155429906c02daa9e,"The songs from the sountrack to ""When Harry Met Sally"" are performed by a singer that has had how many top 20 US albums?",False,1.0,1.0,Reasoning Fail
+5ab642845542995eadeeff8e,Are Broughtonia and Laeliocattleya both orchids?,True,1.0,1.0,Perfect
+5a906a685542990a9849362e,Where was the world cup hosted that Algeria qualified for the first time into the round of 16?,True,1.0,1.0,Perfect
+5a7633ad5542992db9473741,"Which was fought earlier in our nation's history, the Seven Days Battles or the Battle of Manila?",True,1.0,1.0,Perfect
+5a74ce9655429974ef308c6c,"What retailer in ABQ Uptown is headquarted in Poole, Dorset, United Kingdom?",True,1.0,1.0,Perfect
+5a713a5a5542994082a3e6a9,What football club plays in the area between the old tool gates: Brook Bar and Trafford bar?,True,0.5,0.5,Premature Stop
+5ab341f755429969a97a8114,"The song ""Chim Chim Cher-ee"" can be heard  in the ""Mary Poppins"" scene of a Disney ride that debuted in what year?",True,1.0,1.0,Perfect
+5a8325b35542990548d0b18f,"Who held the record for the longest service in the Australian Parliament for a woman, and was surpassed by  a former Australian politician who was the 29th Speaker of the House of Representatives?",False,1.0,1.0,Reasoning Fail
+5ab9374b554299131ca422c6,"Which man who presented the Australia 2022 FIFA World Cup bid was born on October 22, 1930?",True,1.0,1.0,Perfect
+5ae52c0f5542992663a4f12e,What major city is the Faith Lutheran Middle School and High School located by?,True,1.0,1.0,Perfect
+5adbfbd555429947ff173893,What British singer-songwriter hosted the 16th Annual Young Hollywood Awards?,True,1.0,1.0,Perfect
+5ab7f0015542992aa3b8c88b,Who did the Star and Dagger bass player marry?,False,1.0,1.0,Reasoning Fail
+5ac547525542993e66e822a3,"In 2017, what was 3/4th of the organization that also has a Center for Veterinary Medicine as well as part of the U.S. Department of Health and Human Services, spent on?",False,0.5,0.5,Premature Stop
+5a7cbf8c554299452d57b9f4,"Which came out first, Dinosaur or McFarland, USA",True,1.0,1.0,Perfect
+5a7ddc5a5542995f4f4022da,Both Bishop Carroll Catholic High School and Kapaun Mt. Carmel Catholic High School are located in which city in Kansas?,True,1.0,1.0,Perfect
+5a7a1cd85542990783324e65,What was the 58th quadrennial American presidential election held after the 2016 Michigan Democratic primary?,True,1.0,1.0,Perfect
+5ae0a59a55429945ae9593e2,This Celtic ruler who was born in AD 43 ruled southeastern Britain prior to conquest by which empire?,True,1.0,1.0,Perfect
+5a8b987f5542997f31a41d7a,"What is the name of the detective novelist parent of the author of '""Q"" Is for Quarry'?",True,1.0,1.0,Perfect
+5a8739a05542994775f607ab,What is the birthplace of the Senator who represents the first of 62 districts in the State Senate?,True,0.5,0.5,Premature Stop
+5ae67dba55429908198fa5f0,The Memphis Hustle are based in a suburb of a city with a population of what in 2010?,True,1.0,1.0,Perfect
+5a7b3f4d5542992d025e67bb,"Which songwriting duo composed music for ""La La Land"", and created lyrics for ""A Christmas Story: The Musical""? ",True,1.0,1.0,Perfect
+5ae2dfd155429928c423951b,"Which of the city at the south of Shelly Beach, New South Wales is a local government area in the Hunter region of New South Wales, Australia?",True,1.0,1.0,Perfect
+5ab6ba245542995eadef007f,Are Bamboo Mañalac and Danny Jones both musicians?,True,1.0,1.0,Perfect
+5ab8854555429934fafe6e0c,"Works by Hanna Leena Kristiina Varis are part of a collection in a museum that houses approximately 65,000 what?",True,1.0,1.0,Perfect
+5a8eea4a5542990e94052bb7,When was the Western Germanic language spoken from which the small settlement situated on the river Leda opposite Leer derives its name?,False,0.0,0.0,Premature Stop
+5a74c85055429916b0164218,"Born on 6 March 1937, this man was also a citizen of the United Kingdom.",False,1.0,1.0,Reasoning Fail
+5a88dcf9554299206df2b383,"What country does Hatton Hill and Hatton Castle, Angus have in common?",True,1.0,1.0,Perfect
+5a7625c7554299109176e668,What podcast was the cheif executive officer of Nerdist Industries a guest on?,False,0.5,0.5,Premature Stop
+5ac0d83a554299294b219038,Randall Cunningham II was a multi-sport athlete at the high school located in what Nevada city?,True,1.0,1.0,Perfect
+5a790d8f554299029c4b5eec,"Which English musician is known for both the songs ""See Yourself"" and ""Withing You Without You""?",True,1.0,1.0,Perfect
+5ab2c5e255429916697740ba,"Which professional ice hockey position does the Captain of the National Hockey League All-Star Game ""Away Team"" play?",False,1.0,1.0,Reasoning Fail
+5abcfc365542993a06baf9d6,"What year did the series on CBS, starring the actor who known for his role in ""Rebel Without a Cause,"" air?",True,1.0,1.0,Perfect
+5a8ee6915542990e94052bad,"What season was the character introduced that becomes the main antagonist in the  following season, from the animated television series created by Bryan Konietzko and Michael Dante DiMartino as a sequel to """", which aired from 2005 to 2008? ",False,0.5,0.5,Premature Stop
+5abba4855542993f40c73b68,"Who were the directors of the 2009 American science fiction film starring the actor who played Dexter Morgan in the Showtime TV Network series ""Dexter""?",True,1.0,1.0,Perfect
+5ae0bae555429906c02dab08,"Which travel parody series featured American actor, comedian, and radio host best known as the host of ""The Joe Schmo Show""?",True,1.0,1.0,Perfect
+5ab271fe554299449642c8a6,Do The Importance of Being Icelandic and The Five Obstructions belong to different film genres ?,False,1.0,1.0,Reasoning Fail
+5a7997a2554299029c4b5f59,Tefik Selim Mborja was a part of a party that held power in Albania until what year? ,False,0.5,0.5,Premature Stop
+5add673e5542992ae4cec54d,Joe Walker played for which team that ends their regular season with the Civil War rivalry game?,True,1.0,1.0,Perfect
+5ae819ac55429952e35eaa16,"What station broadcast the episode ""Marry Me a Little, Marry Me a Little More"" , of the series created by Max Mutchnick and David Kohan?",False,1.0,1.0,Reasoning Fail
+5aba65a055429939ce03dcd2,Georges-Henri Bousquet translated the work of a historian who is of what heritage?,True,1.0,1.0,Perfect
+5a87bada5542994846c1cddc,In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?,True,1.0,1.0,Perfect
+5ae74fc45542997b22f6a6b4,What is the full name of the viral respiratory disease in which Yi Guan's research helped to prevent the outbreak of?,True,0.5,0.5,Premature Stop
+5adf65555542992d7e9f9334,Which Kentucky Writers Hall of Fame author has had works published by Dim Gray Bar Press?,True,1.0,1.0,Perfect
+5ade69e455429975fa854ec5,What director worked with Vikram Bhatt on a film starring actors Rajneesh Duggal and Adah Sharma?,False,0.0,0.0,Premature Stop
+5ae057fd55429945ae959328, Robert Smith founded the multinational company headquartered in what city?,True,0.5,0.5,Premature Stop
+5ab28019554299722f9b4d51,What amount was the settlement that the character from the Son of al Quada got in 2017?,True,1.0,1.0,Perfect
+5a75f79555429976ec32bcca,"Considered the strongest recorded tropical cyclone, which cyclone had a film made about it in 2007?",True,1.0,1.0,Perfect
+5adef80b5542993a75d263c4,The 2000 British film Snatch was later adapted into a television series for what streaming service?,True,1.0,1.0,Perfect
+5ae0aaf455429945ae959401,Chris Williams last played for which football club from the National League North?,True,0.5,0.5,Premature Stop
+5ab47d765542991751b4d78f,Who designed the hotel that held the IFBB professional bodybuilding competition in September 1991?,True,1.0,1.0,Perfect
+5a7ed2c655429930675135e5,"At the 71st Golden Globe Awards for television in 2013, what achievement did Breaking Bad, police sitcom Brooklyn Nine-Nine and American Hustle attain?",True,1.0,1.0,Perfect
+5ac3e0f7554299194317388b,Which actor does American Beauty and American Beauty have in common?,True,1.0,1.0,Perfect
+5a7bae20554299294a54aa96,Onika Tanya Maraj is a judge on a television show hosted by whom? ,True,1.0,1.0,Perfect
+5ab8ee035542991b5579f04b,Are Hot Rod and The Memory of Our People both magazines?,True,1.0,1.0,Perfect
+5a7a276d5542996c55b2dd27,Who was Chamberlain and Colonel of the military staff of The Merrie Monarch?,False,0.5,0.5,Premature Stop
+5a717d4c5542994082a3e854,"Who has written more than 300 papers, Semyon Aranovich Gershgorin or Pavel Alexandrov?",True,1.0,1.0,Perfect
+5ac02e31554299294b218f3f,Which post DC Extended Universe actress will also play a role in what is intended to be the fifth installment of the DC Extended Universe?,True,0.5,0.5,Premature Stop
+5a79ea435542996c55b2dc9e,Who was the captain of the only battleship to provide gunfire support during the Vietnam War?,True,0.5,0.5,Premature Stop
+5ab7e4dc5542995dae37e9df,"The Polar Bears featuring the voice of Armie Hammer, is also the same voice actor for which character in Cars 3?",True,1.0,1.0,Perfect
+5a834ed95542990548d0b1ca,"Which tower is taller, 712 Fifth Avenue or Manhattan Life Insurance Building?",True,1.0,1.0,Perfect
+5ab41d855542996a3a969f4b,"Is the Pakistan fast bowler who joined the Kent County Cricket Club in June, 2011 a left-hand or right-hand batsmans?",True,1.0,1.0,Perfect
+5a7b7ff75542995eb53be93d,"Who was born first, Arthur Conan Doyle or Penelope Lively?",True,1.0,1.0,Perfect
+5a7d19d85542995ed0d165e8,The Tennessee Volunteers football team plays as a member for a conference in what city?,True,1.0,1.0,Perfect
+5ae7ed17554299540e5a56a3,Ernest Foot was the best friend of the fighter pilot who had how many victories?,True,1.0,1.0,Perfect
+5ab2659e554299340b5254b2,"From March 631 to April 631, Farrukhzad Khosrau V was the king of an empire that succeeded which empire?",True,1.0,1.0,Perfect
+5abd2eab5542992ac4f38210,Which suburb is a soap opera featuring a character named Beverly Marshall set in?,True,1.0,1.0,Perfect
+5abaf3195542996cc5e49f2c,Which country did the Falkland Islands beat in the 2010 Commonwealth games that has eleven administrative divisions?,True,0.5,0.5,Premature Stop
+5a791a97554299148911f9f2,"Which Netflix series ""Unbreakable"" character is Elizabeth Claire Kemper known for playing?",True,1.0,1.0,Perfect
+5adf58f15542993a75d264d2,"Which television series featured an actor who also performed in ""The Young Ones""?",True,1.0,1.0,Perfect
+5adc65e85542996e68525350,Are both Dafeng District and Dazhou located in the same province?,True,1.0,1.0,Perfect
+5a87ab9b5542996e4f3088c2,"In what century did this Native warrior and chief, whose brother Tenskwatawa led the Tippecanoe order of battle, become the primary leader of a large, multi tribal confederacy?",True,1.0,1.0,Perfect
+5a738fe855429908901be2fb,What film was written and directed by Joby Harold with music written by Samuel Sim?,False,0.5,0.5,Premature Stop
+5a8c65a1554299585d9e3680,What is the name of the ethnic group who settled in Canada in the 17th century that participated in a conflict with Irish Catholic immigrants in the Shiners' War?,True,1.0,1.0,Perfect
+5ac2bbd0554299218029db09,The author of The Thing of It Is... is what Nationality?,True,1.0,1.0,Perfect
+5adf3e355542993a75d26440,"How long is the bridge in the Öresund Region that connect Copenhagen, Denmark and Malmo, Sweden?",True,1.0,1.0,Perfect
+5ae82ae555429952e35eaa71,"Martin Patterson ""Pat"" Hingle was a close friend of an actor who achieved success in what Western TV series? ",True,1.0,1.0,Perfect
+5ac289ff5542996366519a02,Is the Marsilea or the Brabejum the genus of more individual species of plants?,True,1.0,1.0,Perfect
+5a7a5b3a5542996c55b2dd71,What building is opposite the ceremonial meeting place of the Accession Council in the United Kingdom?,False,0.5,0.5,Premature Stop
+5ab8688b55429934fafe6daa,"What material did a hairdresser from Yorkshire, England invent that was named by his granddaughter?",False,1.0,1.0,Reasoning Fail
+5a7a3a945542996a35c17147,One Raffles Place is one of the tallest skyscrapers in the city of Singapore and tallest in the wolrd outside North America until it was succeeded by a Building in city?,False,0.5,0.5,Premature Stop
+5ab9b29c554299743d22ebae,"Which case came first, Craig v. Boren or United States v. Paramount Pictures, Inc.?",False,1.0,1.0,Reasoning Fail
+5a8b63fa55429950cd6afcd7,What is the nickname of the city where Darling's Waterfront Pavilion is located?,True,1.0,1.0,Perfect
+5ade51b45542997c77adedf4,The Kansas City Wizards have had three home venues in Kansas City in their time.  Which was their first?,True,0.5,0.5,Premature Stop
+5ae4c49a5542995dadf24400,"Henry Hall is known for fighting in the Revolutionary War, and for being the first to successfully cultivate this food found in what type of bogs?",True,1.0,1.0,Perfect
+5a7d3470554299452d57bb56,A scam involving a male calling small town fast-food restaurants and pretending to be a police officer to have them strip search employees was turned into a movie of what name?,True,1.0,1.0,Perfect
+5ae4f2c75542993aec5ec0fb,"What airport serviced by American Airlines Shuttle, is also the largest airport in the New England region and 17th busiest in the U.S?",True,1.0,1.0,Perfect
+5ab1d7ac554299449642c7e6,"Which genus has more species, Xanthoceras or Ehretia?",True,1.0,1.0,Perfect
+5a85cead5542991dd0999ea9,What arcade game is named after the only player in major league history to have a 0.300 batting average for 7 consecutive seasons?,False,1.0,1.0,Reasoning Fail
+5a73a7c755429978a71e9068,What american actress/singer born in 1956 recorded the song Something there for beauty and the beast?,False,1.0,1.0,Reasoning Fail
+5a7f113d55429934daa2fcbe,Which professional baseball player and National 1993 Baseball Hall of Fame inductee is featured in the Greatest Sports Legends anthology? ,True,1.0,1.0,Perfect
+5ae6828f5542996d980e7bb9,Salisbury Woodland Gardens links a zoo with a park designed and built under the watchful eye of who?,True,1.0,1.0,Perfect
+5ab31864554299233954ff06,What class of instrument does Apatim Majumdar play?,False,1.0,1.0,Reasoning Fail
+5abe239355429976d4830a7d,Jamie Harris is best known for his role as The Hook-Handed Man in a movie directed by who ?,True,1.0,1.0,Perfect
+5ac2659b55429963665199a1,"How many laps did Harry Prowell run during the 10,000 metres race at the 1967 Pan American Games?",True,1.0,1.0,Perfect
+5ae058e855429945ae959331,Are  Chrysalis and Look both women's magazines?,True,1.0,1.0,Perfect
+5a7b8749554299294a54a9db,"Which author has won more Pulitzer Prizes, Thomas Friedman or Henri Bergson?",True,1.0,1.0,Perfect
+5a864ff7554299211dda2af2,"Yoann Lemoine, a French video director, has created music videos for Lana Del Rey, Katy Perry, and an orchestral country pop ballad by which top pop artist?",True,1.0,1.0,Perfect
