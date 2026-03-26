@@ -62,6 +62,7 @@ except ImportError:
     _external_reward = None
     REWARD_SOURCE = "placeholder (compute_reward.py not found)"
 
+EFFICIENCY_WEIGHT = 0.3  # set by main() from --efficiency_weight arg
 
 def _parse_completion(completion):
     """Extract predicted answer and chunks read from a model completion string."""
@@ -98,6 +99,7 @@ def grpo_reward_wrapper(completions, gold_answer, **_kwargs):
             predicted_answer=predicted_answer,
             chunks_read=chunks_read,
             total_chunks=10,
+            efficiency_weight=EFFICIENCY_WEIGHT,
         )
         rewards.append(result["reward"])
     return rewards
@@ -221,7 +223,13 @@ def main():
                         help="HuggingFace repo to push final adapters (e.g. s2277161/active-reader-grpo-v1)")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--resume_from_checkpoint", type=str, default=None)
+    parser.add_argument("--efficiency_weight", type=float, default=0.3,
+                        help="Weight for efficiency penalty in reward function")
+
     args = parser.parse_args()
+
+    global EFFICIENCY_WEIGHT
+    EFFICIENCY_WEIGHT = args.efficiency_weight
 
     # GPU Check
     assert torch.cuda.is_available(), "No GPU found, GRPO requires a GPU"
