@@ -38,10 +38,10 @@ from pathlib import Path
 
 # ── paths ─────────────────────────────────────────────────────────────────────
 
-SCRIPT_DIR  = Path(__file__).parent
-EVAL_PATH   = SCRIPT_DIR / "evaluation_result_dev_250.json"
-HOTPOT_PATH = SCRIPT_DIR / "data" / "hotpot_dev_distractor_v1.json"
-CSV_OUT     = SCRIPT_DIR / "sft_audit_details.csv"
+ROOT        = Path(__file__).resolve().parent.parent
+EVAL_PATH   = ROOT / "logs" / "evaluation_result_dev_250.json"
+HOTPOT_PATH = ROOT / "data" / "hotpot_dev_distractor_v1.json"
+CSV_OUT     = ROOT / "logs" / "sft_audit_details.csv"
 
 STANDARD_MENU_SIZE = 10   # HotpotQA distractor setting always has 10 paragraphs
 

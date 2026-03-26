@@ -40,15 +40,15 @@ from pathlib import Path
 
 # ── file paths ────────────────────────────────────────────────────────────────
 
-BASE = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent.parent
 
-EVAL_PATH = BASE / "evaluation_result_dev_250.json"
+EVAL_PATH = ROOT / "logs" / "evaluation_result_dev_250.json"
 
 ORACLE_CANDIDATES = [
-    BASE.parent / "oracle_traces_dev_0803.json",  # fixed oracle (correct index space)
-    BASE / "oracle_traces_dev.json",               # legacy (may not exist)
-    BASE / "oracle_traces_sft.json",               # fallback 1 (wrong index space)
-    BASE / "chunked_data.json",                    # fallback 2
+    ROOT / "data" / "oracle_traces_dev_0803.json",  # fixed oracle (correct index space)
+    ROOT / "data" / "oracle_traces_dev.json",        # legacy (may not exist)
+    ROOT / "data" / "oracle_traces_sft.json",        # fallback 1 (wrong index space)
+    ROOT / "data" / "chunked_data.json",             # fallback 2
 ]
 
 

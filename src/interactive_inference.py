@@ -1,5 +1,8 @@
 import json
+from pathlib import Path
 import torch
+
+_REPO_ROOT = Path(__file__).resolve().parent.parent
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 from peft import PeftModel
 from budget_env import BudgetEnv, EpisodeResult
@@ -138,7 +141,7 @@ def main():
         ]
     }
 
-    with open('evaluation_results_dev.json', 'w') as f:
+    with open(_REPO_ROOT / "logs" / "evaluation_results_dev.json", 'w') as f:
         json.dump(output, f, indent=2)
 
     print("Saved all metrics and examples to evaluation_results_final.json")
