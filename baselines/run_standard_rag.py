@@ -23,7 +23,7 @@ from typing import Dict, List, Tuple
 import warnings
 
 # Add parent directory to path for imports
-sys.path.insert(0, str(Path(__file__).parent.parent))
+sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from model_utils import load_model_with_fallback, count_tokens_in_chunks
 

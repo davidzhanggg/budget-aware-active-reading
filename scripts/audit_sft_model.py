@@ -30,9 +30,8 @@ import matplotlib.pyplot as plt
 # Path setup — make evaluate_results importable
 # ---------------------------------------------------------------------------
 
-_CW4_ROOT   = Path(__file__).resolve().parent
-_BAR_ROOT   = _CW4_ROOT / "budget-aware-active-reading"
-sys.path.insert(0, str(_BAR_ROOT))
+_REPO_ROOT  = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(_REPO_ROOT / "src"))
 
 from evaluate_results import (  # noqa: E402
     evaluate_comprehensive,
@@ -45,19 +44,19 @@ from evaluate_results import (  # noqa: E402
 # Default file paths
 # ---------------------------------------------------------------------------
 
-_GOLD_FILE         = _BAR_ROOT / "data" / "hotpot_dev_distractor_v1.json"
-_CHUNK_MAP_FILE    = _BAR_ROOT / "data" / "chunks_paragraph.json"
-_SFT_PRED_FILE     = _CW4_ROOT / "sft_predictions.json"
-_RESULTS_DIR       = _BAR_ROOT / "results"
-_PLOTS_DIR         = _BAR_ROOT / "plots"
-_OUTPUT_PLOT       = _RESULTS_DIR / "sft_audit_pareto.png"
+_GOLD_FILE         = _REPO_ROOT / "data" / "hotpot_dev_distractor_v1.json"
+_CHUNK_MAP_FILE    = _REPO_ROOT / "data" / "chunks_paragraph.json"
+_SFT_PRED_FILE     = _REPO_ROOT / "sft_predictions.json"
+_RESULTS_DIR       = _REPO_ROOT / "results"
+_PLOTS_DIR         = _REPO_ROOT / "figures"
+_OUTPUT_PLOT       = _REPO_ROOT / "figures" / "sft_audit_pareto.png"
 
 # Candidate paths for pre-computed baseline metrics
 _BASELINE_METRICS_JSON = _PLOTS_DIR / "baseline_metrics.json"
 _BASELINE_INDIVIDUAL   = {
-    "Random":       _RESULTS_DIR / "baseline_random.json",
-    "RAG":          _RESULTS_DIR / "baseline_rag_top2.json",
-    "Full Context": _RESULTS_DIR / "baseline_full_context.json",
+    "Random":       _REPO_ROOT / "logs" / "baseline_random.json",
+    "RAG":          _REPO_ROOT / "logs" / "baseline_rag_top2.json",
+    "Full Context": _REPO_ROOT / "logs" / "baseline_full_context.json",
 }
 
 
@@ -234,7 +233,7 @@ def _load_baselines() -> List[Dict]:
                     })
             if baselines:
                 print(f"[INFO] Loaded {len(baselines)} baseline(s) from "
-                      f"{_BASELINE_METRICS_JSON.relative_to(_CW4_ROOT)}")
+                      f"{_BASELINE_METRICS_JSON.relative_to(_REPO_ROOT)}")
                 return baselines
 
     # Strategy 2 — individual files
@@ -249,7 +248,7 @@ def _load_baselines() -> List[Dict]:
                     "avg_tokens": float(entry["avg_tokens"]),
                 })
                 print(f"[INFO] Loaded baseline '{name}' from "
-                      f"{path.relative_to(_CW4_ROOT)}")
+                      f"{path.relative_to(_REPO_ROOT)}")
 
     if not baselines:
         print("[WARNING] No baseline result files found. "
@@ -348,7 +347,7 @@ def plot_sft_pareto(
     plt.tight_layout()
     plt.savefig(output_path, dpi=150, bbox_inches="tight")
     plt.close(fig)
-    print(f"[PLOT] Saved → {output_path.relative_to(_CW4_ROOT)}")
+    print(f"[PLOT] Saved → {output_path.relative_to(_REPO_ROOT)}")
 
 
 # ---------------------------------------------------------------------------
@@ -413,7 +412,7 @@ def print_report(core: Dict, behavior: Dict, plot_path: Path) -> None:
     print(f"    \u2192 Retrieval succeeded but the LLM failed to synthesise the answer.")
     print()
     print("[ VISUAL OUTPUT ]")
-    print(f"  Pareto plot saved to: {plot_path.relative_to(_CW4_ROOT)}")
+    print(f"  Pareto plot saved to: {plot_path.relative_to(_REPO_ROOT)}")
     print()
     print(bar)
     print()

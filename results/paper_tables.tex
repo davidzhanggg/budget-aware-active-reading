@@ -1,0 +1,69 @@
+% ── Table 1: Main Results ──────────────────────────────────────────
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\caption{Main results on HotpotQA development set (1\,000 aligned questions unless noted).
+Token F1 uses the official SQuAD/HotpotQA normalisation.
+Token Savings $= 1 - \bar{k}/10$, where $\bar{k}$ is the mean chunks read
+from 10 available.
+\textbf{Bold}: best value per column (F1 and Savings: higher; Chunks and Words: lower).}
+\label{tab:main_results}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{Token F1} & \textbf{Avg Chunks} & \textbf{Savings} & \textbf{Avg Words} & \textbf{$n$} \\
+\midrule
+  BM25 RAG (K=2) & 48.79\% & \textbf{2.0} & \textbf{80.00\%} & \textbf{1.9} & 1000 \\
+  Full Context & 63.83\% & 10.0 & 0.00\% & 1.9 & 1000 \\
+  SFT Active Reader\rlap{$^\dagger$} & 65.04\% & \textbf{2.0} & \textbf{80.00\%} & 3.8 & 250 \\
+  \midrule
+  GRPO ($\lambda_e=0.3$) & \textbf{65.51\%} & \textbf{2.0} & \textbf{80.00\%} & 4.7 & 1000 \\
+  GRPO ($\lambda_e=0.1$) & 64.64\% & \textbf{2.0} & \textbf{80.00\%} & 4.8 & 1000 \\
+\bottomrule
+\end{tabular}
+\vspace{3pt}
+
+{\footnotesize $^\dagger$SFT Active Reader evaluated on 250-question subset.}
+\end{table}
+
+% ── Table 2: GRPO Ablation ─────────────────────────────────────────
+
+\begin{table}[t]
+\centering
+\small
+\caption{Efficiency-weight ablation on 1\,000 HotpotQA dev questions.
+Both GRPO variants exhibit Policy Inertia: despite varying $\lambda_e$,
+the policy reads exactly 2 chunks for every question, mirroring the SFT prior.}
+\label{tab:ablation}
+\begin{tabular}{lrrrr}
+\toprule
+$\lambda_e$ & \textbf{Token F1} & \textbf{Avg Chunks} & \textbf{Savings} & \textbf{Avg Words} \\
+\midrule
+  $\lambda_e = 0.3$ & 65.51\% & 2.0 & 80.00\% & 4.7 \\
+  $\lambda_e = 0.1$ & 64.64\% & 2.0 & 80.00\% & 4.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ── Table 3: Error Analysis ────────────────────────────────────────
+
+\begin{table}[t]
+\centering
+\small
+\caption{Error analysis of the SFT Active Reader on 250 HotpotQA dev questions
+(\texttt{sft\_audit\_details.csv}).
+Accuracy = fraction of questions answered correctly within that category.}
+\label{tab:error_analysis}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Category} & \textbf{Count} & \textbf{Share} & \textbf{Accuracy} \\
+\midrule
+  Perfect & 171 & 68.4\% & 100.0\% \\
+  Reasoning Failure & 43 & 17.2\% & 0.0\% \\
+  Premature Stop & 36 & 14.4\% & 44.4\% \\
+\midrule
+  \textit{Total} & 250 & 100.0\% & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

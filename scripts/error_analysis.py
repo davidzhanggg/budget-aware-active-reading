@@ -46,10 +46,10 @@ from pathlib import Path
 
 # ── paths ─────────────────────────────────────────────────────────────────────
 
-BASE         = Path(__file__).parent
-EVAL_PATH    = BASE / "evaluation_results_dev.json"
-HOTPOT_PATH  = BASE / "data" / "hotpot_dev_distractor_v1.json"
-CSV_OUT      = BASE / "error_analysis.csv"
+ROOT         = Path(__file__).resolve().parent.parent
+EVAL_PATH    = ROOT / "logs" / "evaluation_results_dev.json"
+HOTPOT_PATH  = ROOT / "data" / "hotpot_dev_distractor_v1.json"
+CSV_OUT      = ROOT / "logs" / "error_analysis.csv"
 
 STANDARD_MENU_SIZE = 10
 
