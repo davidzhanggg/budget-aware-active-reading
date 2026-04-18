@@ -10,7 +10,7 @@
 cd /home/s2890878/mlpractical/mlp_coursework2 
 source /home/s2890878/miniconda3/bin/activate mlp
 
-export HF_TOKEN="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"
+export HF_TOKEN="HF_TOKEN"
 
 echo "Starting Inference Pipeline for JSONs..."
 
